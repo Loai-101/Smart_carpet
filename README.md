@@ -30,6 +30,16 @@ npm run build
 npm run preview   # optional: preview production build
 ```
 
+## Deploy on Vercel
+
+The project is configured for [Vercel](https://vercel.com):
+
+1. Push your code to GitHub/GitLab/Bitbucket.
+2. Import the repo in [Vercel](https://vercel.com/new); Vercel will detect Vite.
+3. Deploy (no env vars required).
+
+`vercel.json` is included so client-side routes (e.g. `/product`, `/order`, `/contact`) work on refresh and direct links.
+
 ## Project structure
 
 ```

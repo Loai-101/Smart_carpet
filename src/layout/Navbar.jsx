@@ -2,20 +2,31 @@ import { useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Menu, X, ShoppingCart, Globe } from 'lucide-react'
-import { Button } from '../components/Button'
 import { useCart } from '../context/CartContext'
+import { useCurrency } from '../context/CurrencyContext'
 
 const navLinks = [
   { to: '/', key: 'nav.home' },
   { to: '/product', key: 'nav.product' },
-  { to: '/order', key: 'nav.order' },
   { to: '/contact', key: 'nav.contact' },
+]
+
+const CURRENCY_OPTIONS = [
+  { value: 'SAR', key: 'nav.currencySAR' },
+  { value: 'AED', key: 'nav.currencyAED' },
+  { value: 'KWD', key: 'nav.currencyKWD' },
+  { value: 'BHD', key: 'nav.currencyBHD' },
+  { value: 'OMR', key: 'nav.currencyOMR' },
+  { value: 'QAR', key: 'nav.currencyQAR' },
+  { value: 'USD', key: 'nav.currencyDollar' },
+  { value: 'EUR', key: 'nav.currencyEuro' },
 ]
 
 export function Navbar() {
   const { t, i18n } = useTranslation()
   const location = useLocation()
   const { count } = useCart()
+  const { currency, setCurrency } = useCurrency()
   const [mobileOpen, setMobileOpen] = useState(false)
 
   const isRtl = i18n.language === 'ar'
@@ -56,6 +67,19 @@ export function Navbar() {
         </ul>
 
         <div className="flex items-center gap-2">
+          <select
+            value={currency}
+            onChange={(e) => setCurrency(e.target.value)}
+            className="px-3 py-2 rounded-lg text-charcoal-700 bg-sand-50 border border-sand-200 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500 cursor-pointer"
+            aria-label={t('nav.currency')}
+          >
+            {CURRENCY_OPTIONS.map((opt) => (
+              <option key={opt.value} value={opt.value}>
+                {t(opt.key)}
+              </option>
+            ))}
+          </select>
+
           <button
             type="button"
             onClick={switchLang}
@@ -67,7 +91,7 @@ export function Navbar() {
           </button>
 
           <Link
-            to="/product"
+            to="/order"
             className="relative p-2 rounded-lg text-charcoal-700 hover:bg-sand-100 focus:outline-none focus:ring-2 focus:ring-emerald-500 transition-colors"
             aria-label={t('nav.cart')}
           >
@@ -93,6 +117,18 @@ export function Navbar() {
 
       {mobileOpen && (
         <div className="md:hidden border-t border-sand-200 bg-white/95 backdrop-blur-md">
+          <div className="px-4 pt-4 pb-2">
+            <label className="block text-sm font-medium text-charcoal-600 mb-1">{t('nav.currency')}</label>
+            <select
+              value={currency}
+              onChange={(e) => { setCurrency(e.target.value); setMobileOpen(false) }}
+              className="w-full px-3 py-2 rounded-lg text-charcoal-700 bg-sand-50 border border-sand-200"
+            >
+              {CURRENCY_OPTIONS.map((opt) => (
+                <option key={opt.value} value={opt.value}>{t(opt.key)}</option>
+              ))}
+            </select>
+          </div>
           <ul className="px-4 py-4 flex flex-col gap-1">
             {navLinks.map(({ to, key }) => (
               <li key={to}>

@@ -129,30 +129,6 @@ export default function Contact() {
               </Button>
             </form>
           </Card>
-
-          <div className="mt-8 flex justify-center gap-6">
-            <a
-              href="#"
-              className="w-10 h-10 rounded-full bg-sand-200 flex items-center justify-center text-charcoal-600 hover:bg-emerald-100 hover:text-emerald-600 transition-colors focus:outline-none focus:ring-2 focus:ring-emerald-500"
-              aria-label="Facebook"
-            >
-              <span className="text-lg font-bold">f</span>
-            </a>
-            <a
-              href="#"
-              className="w-10 h-10 rounded-full bg-sand-200 flex items-center justify-center text-charcoal-600 hover:bg-emerald-100 hover:text-emerald-600 transition-colors focus:outline-none focus:ring-2 focus:ring-emerald-500"
-              aria-label="Twitter"
-            >
-              <span className="text-lg font-bold">𝕏</span>
-            </a>
-            <a
-              href="#"
-              className="w-10 h-10 rounded-full bg-sand-200 flex items-center justify-center text-charcoal-600 hover:bg-emerald-100 hover:text-emerald-600 transition-colors focus:outline-none focus:ring-2 focus:ring-emerald-500"
-              aria-label="Instagram"
-            >
-              <span className="text-lg font-bold">📷</span>
-            </a>
-          </div>
         </div>
       </div>
     </>

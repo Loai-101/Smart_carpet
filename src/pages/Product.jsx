@@ -3,6 +3,7 @@ import { Helmet } from 'react-helmet-async'
 import { useTranslation } from 'react-i18next'
 import { product as productData } from '../data/product'
 import { useCart } from '../context/CartContext'
+import { useCurrency } from '../context/CurrencyContext'
 import { useToast } from '../context/ToastContext'
 import { Button } from '../components/Button'
 import { Card } from '../components/Card'
@@ -12,8 +13,10 @@ export default function Product() {
   const { t } = useTranslation()
   const { addItem } = useCart()
   const { addToast } = useToast()
+  const { formatPriceIn } = useCurrency()
   const [quantity, setQuantity] = useState(1)
   const [activeImage, setActiveImage] = useState(0)
+  const totalPrice = productData.price * quantity
 
   const product = {
     ...productData,
@@ -84,8 +87,13 @@ export default function Product() {
                 <div className="mb-6">
                   <span className="text-sm text-charcoal-500">{t('product.price')}</span>
                   <p className="text-2xl font-bold text-emerald-700">
-                    {product.price} {product.currency}
+                    {formatPriceIn(totalPrice, 'BHD')}
                   </p>
+                  {quantity > 1 && (
+                    <p className="text-sm text-charcoal-500 mt-1">
+                      {formatPriceIn(product.price, 'BHD')} × {quantity}
+                    </p>
+                  )}
                 </div>
 
                 <div className="mb-6">

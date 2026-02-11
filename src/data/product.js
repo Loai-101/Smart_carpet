@@ -5,9 +5,9 @@ export const product = {
   price: 299,
   currency: 'SAR',
   images: [
-    'https://picsum.photos/seed/prayermat1/600/600',
-    'https://picsum.photos/seed/prayermat2/600/600',
-    'https://picsum.photos/seed/prayermat3/600/600',
+    'https://res.cloudinary.com/dvybb2xnc/image/upload/v1770801882/ChatGPT_Image_Feb_11_2026_12_24_19_PM_wbemfv.png',
+    'https://res.cloudinary.com/dvybb2xnc/image/upload/v1770806799/ChatGPT_Image_Feb_11_2026_01_46_08_PM_oyj5os.png',
+    'https://res.cloudinary.com/dvybb2xnc/image/upload/v1770807042/ChatGPT_Image_Feb_11_2026_01_50_25_PM_qf6aw4.png',
   ],
   specs: [
     { key: 'Weight', value: '~1.2 kg' },

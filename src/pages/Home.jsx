@@ -19,6 +19,7 @@ import { Card } from '../components/Card'
 import { SectionHeading } from '../components/SectionHeading'
 import { FAQAccordion } from '../components/FAQAccordion'
 import { TestimonialCard } from '../components/TestimonialCard'
+import { ScrollReveal } from '../components/ScrollReveal'
 
 const trustIcons = {
   easy: Hand,
@@ -42,7 +43,7 @@ const steps = [
 ]
 
 export default function Home() {
-  const { t } = useTranslation()
+  const { t, i18n } = useTranslation()
   const navigate = useNavigate()
 
   return (
@@ -54,7 +55,7 @@ export default function Home() {
 
       <div>
         <section className="flex flex-col justify-start px-4 pt-2 md:pt-4 pb-16 md:pb-24">
-          <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-14 items-center">
+          <ScrollReveal className="max-w-6xl mx-auto grid md:grid-cols-2 gap-14 items-center">
             <div className="relative min-h-[50vh] md:min-h-[60vh] flex items-center justify-center order-2 md:order-1">
               <div className="absolute inset-0 bg-gradient-to-br from-emerald-100/40 to-sand-100/40 rounded-3xl blur-2xl -z-10" />
               <div className="relative w-full max-w-lg drop-shadow-2xl">
@@ -65,7 +66,7 @@ export default function Home() {
                 />
               </div>
             </div>
-            <div className="animate-fade-in order-1 md:order-2">
+            <div className="order-1 md:order-2">
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-charcoal-900 leading-tight mb-6 tracking-tight">
                 {t('hero.title')}
               </h1>
@@ -81,38 +82,36 @@ export default function Home() {
                 </Button>
               </div>
             </div>
-          </div>
+          </ScrollReveal>
         </section>
 
         <section className="py-16 border-y border-sand-200/80 bg-white/95 backdrop-blur-md">
-          <div className="max-w-6xl mx-auto px-4">
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
-              {[
-                { key: 'easyToUse', icon: 'easy' },
-                { key: 'designedForElderly', icon: 'elderly' },
-                { key: 'clearVoice', icon: 'voice' },
-              ].map(({ key, icon }) => {
-                const Icon = trustIcons[icon]
-                return (
-                  <div
-                    key={key}
-                    className="flex flex-col items-center text-center gap-4 p-6 rounded-2xl border border-sand-200/60 bg-white/80 hover:bg-white hover:shadow-lg hover:border-emerald-200/80 transition-all duration-300"
-                  >
-                    <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-100 to-emerald-50 flex items-center justify-center text-emerald-600 shadow-sm">
-                      <Icon className="w-8 h-8" />
-                    </div>
-                    <span className="font-semibold text-charcoal-800 text-lg">
-                      {t(`trust.${key}`)}
-                    </span>
+          <ScrollReveal className="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-10 scroll-reveal-stagger">
+            {[
+              { key: 'easyToUse', icon: 'easy' },
+              { key: 'designedForElderly', icon: 'elderly' },
+              { key: 'clearVoice', icon: 'voice' },
+            ].map(({ key, icon }) => {
+              const Icon = trustIcons[icon]
+              return (
+                <div
+                  key={key}
+                  className="flex flex-col items-center text-center gap-4 p-6 rounded-2xl border border-sand-200/60 bg-white/80 hover:bg-white hover:shadow-lg hover:border-emerald-200/80 transition-all duration-300"
+                >
+                  <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-100 to-emerald-50 flex items-center justify-center text-emerald-600 shadow-sm">
+                    <Icon className="w-8 h-8" />
                   </div>
-                )
-              })}
-            </div>
-          </div>
+                  <span className="font-semibold text-charcoal-800 text-lg">
+                    {t(`trust.${key}`)}
+                  </span>
+                </div>
+              )
+            })}
+          </ScrollReveal>
         </section>
 
         <section className="py-24 px-4">
-          <div className="max-w-6xl mx-auto">
+          <ScrollReveal className="max-w-6xl mx-auto scroll-reveal-stagger">
             <SectionHeading
               titleKey="features.title"
               subtitleKey="features.subtitle"
@@ -130,11 +129,11 @@ export default function Home() {
                 </Card>
               ))}
             </div>
-          </div>
+          </ScrollReveal>
         </section>
 
         <section className="py-24 px-4 bg-white/90 backdrop-blur-md">
-          <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-14 items-center">
+          <ScrollReveal className="max-w-6xl mx-auto grid md:grid-cols-2 gap-14 items-center">
             <div className="flex justify-center items-center order-2 md:order-1">
               <div className="relative w-full max-w-md overflow-hidden p-4 border-0 shadow-none bg-transparent">
                 <img
@@ -165,16 +164,16 @@ export default function Home() {
                 ))}
               </div>
             </div>
-          </div>
+          </ScrollReveal>
         </section>
 
-        <section className="py-24 px-4 overflow-hidden">
-          <div className="max-w-6xl mx-auto">
+        <section key={i18n.language} className="py-24 px-4 overflow-hidden">
+          <ScrollReveal className="max-w-6xl mx-auto">
             <SectionHeading
               titleKey="testimonials.title"
               subtitleKey="testimonials.subtitle"
             />
-            <div className="relative -mx-4 md:-mx-6 overflow-hidden">
+            <div className="relative -mx-4 md:-mx-6 overflow-hidden" dir="ltr">
               <div className="testimonials-marquee-inner flex gap-6 w-max">
                 {[...Array(2)].map((_, set) =>
                   [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((i) => (
@@ -188,18 +187,18 @@ export default function Home() {
                 )}
               </div>
             </div>
-          </div>
+          </ScrollReveal>
         </section>
 
         <section className="py-24 px-4 bg-white/90 backdrop-blur-md">
-          <div className="max-w-6xl mx-auto">
+          <ScrollReveal className="max-w-6xl mx-auto">
             <SectionHeading titleKey="faq.title" />
             <FAQAccordion />
-          </div>
+          </ScrollReveal>
         </section>
 
         <section className="py-24 px-4">
-          <div className="max-w-4xl mx-auto">
+          <ScrollReveal className="max-w-4xl mx-auto">
             <Card className="text-center py-16 px-8 !bg-gradient-to-br from-emerald-50 to-white border-2 border-emerald-200/60 shadow-2xl shadow-emerald-500/10">
               <h2 className="text-2xl md:text-4xl font-bold text-charcoal-900 mb-8 leading-tight">
                 {t('ctaBanner.title')}
@@ -208,7 +207,7 @@ export default function Home() {
                 {t('ctaBanner.button')}
               </Button>
             </Card>
-          </div>
+          </ScrollReveal>
         </section>
       </div>
     </>

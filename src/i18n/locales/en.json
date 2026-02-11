@@ -5,11 +5,20 @@
     "product": "Product",
     "order": "Order",
     "contact": "Contact",
-    "cart": "Cart"
+    "cart": "Cart",
+    "currency": "Currency",
+    "currencySAR": "Saudi Arabia (ر.س)",
+    "currencyAED": "UAE (د.إ)",
+    "currencyKWD": "Kuwait (د.ك)",
+    "currencyBHD": "Bahrain (د.ب)",
+    "currencyOMR": "Oman (ر.ع)",
+    "currencyQAR": "Qatar (ر.ق)",
+    "currencyDollar": "Dollar ($)",
+    "currencyEuro": "Euro (€)"
   },
   "hero": {
     "title": "Smart Prayer Mat – Electronic Imam for Elderly",
-    "subtitle": "A gentle electronic guide that helps seniors perform prayer with confidence. Voice guidance, motion detection, and simple controls—all in one elegant mat.",
+    "subtitle": "A gentle and intelligent electronic guide designed to help elderly users pray with confidence and peace of mind. Clear voice guidance, precise motion sensing, and simple app-based controls — all integrated into an elegant and comfortable design.",
     "ctaPrimary": "Order Now",
     "ctaSecondary": "View Product",
     "imageAlt": "Smart Prayer Mat"
@@ -72,18 +81,18 @@
   "faq": {
     "title": "Frequently Asked Questions",
     "q1": "Is the mat suitable for beginners?",
-    "a1": "Yes. The mat is designed for all levels, with clear step-by-step voice guidance.",
+    "a1": "Yes, the mat is designed to be user-friendly for all ages. It provides step-by-step voice guidance, making it ideal for elderly users and beginners.",
     "q2": "How long does the battery last?",
-    "a2": "Up to several weeks with normal daily use. It recharges via USB.",
-    "q3": "Can I use it for all five daily prayers?",
-    "a3": "Yes. You can select Fajr, Dhuhr, Asr, Maghrib, or Isha.",
-    "q4": "Is it washable?",
-    "a4": "The surface is wipeable. The electronic unit is removable for safe cleaning.",
+    "a2": "The battery lasts several days under normal use and can be easily recharged using a standard home charging port.",
+    "q3": "Can it be used for all five daily prayers?",
+    "a3": "Yes, the mat supports all five daily prayers, and the app sends notifications at each prayer time.",
+    "q4": "Can it be washed?",
+    "a4": "The outer surface can be gently cleaned with a damp cloth. It should not be fully submerged in water due to the internal electronic components.",
     "q5": "What is the warranty?",
-    "a5": "One year warranty on the device. Contact us for support."
+    "a5": "The product includes a one-year warranty against manufacturing defects, with technical support available through the app or customer service."
   },
   "ctaBanner": {
-    "title": "Ready to bring peace of mind to your home?",
+    "title": "Are you ready to bring comfort and peace to every prayer?",
     "button": "Order Now"
   },
   "product": {
@@ -97,20 +106,38 @@
     "addedToCart": "Added to cart"
   },
   "order": {
-    "title": "Place Your Order",
-    "subtitle": "Fill in your details and we'll get in touch",
+    "title": "Checkout",
+    "subtitle": "Review your cart, enter shipping details, and complete your order",
+    "steps": {
+      "cart": "Cart",
+      "shipping": "Shipping",
+      "review": "Review & Pay"
+    },
+    "summary": "Order Summary",
+    "subtotal": "Subtotal",
+    "shippingCost": "Shipping",
+    "total": "Total",
+    "shippingTitle": "Shipping Details",
+    "paymentTitle": "Payment & Place Order",
+    "paymentNote": "We will contact you to confirm payment and delivery. Cash on delivery available.",
     "form": {
       "fullName": "Full Name",
       "phone": "Phone",
       "address": "Address",
       "city": "City",
+      "country": "Country",
+      "postalCode": "Postal Code",
       "quantity": "Quantity",
       "notes": "Notes (optional)"
     },
-    "summary": "Order Summary",
-    "subtotal": "Subtotal",
-    "submit": "Submit Order",
-    "success": "Order submitted successfully! We will contact you soon."
+    "shippingMethod": "Shipping Method",
+    "shippingStandard": "Standard (5–7 days)",
+    "shippingExpress": "Express (2–3 days)",
+    "submit": "Place Order",
+    "success": "Order submitted successfully! We will contact you soon for payment and shipping.",
+    "emptyCart": "Your cart is empty",
+    "emptyCartCta": "Add a product to your cart to checkout",
+    "removeItem": "Remove"
   },
   "contact": {
     "title": "Contact Us",
