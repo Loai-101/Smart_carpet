@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply text-charcoal-900 antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+    /* Strong overlay so text and cards stay clearly readable on background */
+    background-image: linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.94) 0%,
+      rgba(252, 252, 250, 0.92) 50%,
+      rgba(255, 255, 255, 0.94) 100%
+    ), url('https://res.cloudinary.com/dvybb2xnc/image/upload/v1762064431/Screenshot_2025-11-02_092017_biizor.png');
+    background-size: cover, cover;
+    background-position: center, center;
+    background-attachment: fixed, fixed;
+  }
+  [dir="rtl"] body {
+    font-family: 'Cairo', 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/[0.98] backdrop-blur-lg border border-sand-200/90 shadow-xl rounded-2xl;
+  }
+}
+
+@keyframes testimonials-scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+[dir="rtl"] .testimonials-marquee-inner {
+  animation-direction: reverse;
+}
+.testimonials-marquee-inner {
+  animation: testimonials-scroll 120s linear infinite;
+}

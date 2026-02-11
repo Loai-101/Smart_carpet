@@ -1,0 +1,142 @@
+{
+  "nav": {
+    "brand": "Smart Mat",
+    "home": "Home",
+    "product": "Product",
+    "order": "Order",
+    "contact": "Contact",
+    "cart": "Cart"
+  },
+  "hero": {
+    "title": "Smart Prayer Mat – Electronic Imam for Elderly",
+    "subtitle": "A gentle electronic guide that helps seniors perform prayer with confidence. Voice guidance, motion detection, and simple controls—all in one elegant mat.",
+    "ctaPrimary": "Order Now",
+    "ctaSecondary": "View Product",
+    "imageAlt": "Smart Prayer Mat"
+  },
+  "trust": {
+    "easyToUse": "Easy to Use",
+    "designedForElderly": "Designed for Elderly",
+    "clearVoice": "Clear Voice Guidance"
+  },
+  "features": {
+    "title": "Features",
+    "subtitle": "Everything you need for comfortable, guided prayer",
+    "motionDetection": "Smart Adhan Notifications",
+    "motionDesc": "The app sends an automatic alert at each prayer time to the elderly user's or caregiver's phone.",
+    "voiceGuidance": "App Connectivity",
+    "voiceDesc": "Direct Bluetooth connection to manage settings and monitor the prayer mat status.",
+    "simpleControls": "Imam Voice Selection",
+    "simpleDesc": "Choose the preferred Imam voice before starting the prayer.",
+    "rechargeable": "Adjustable Prayer Duration",
+    "rechargeableDesc": "Customize recitation speed or duration according to the user's comfort.",
+    "lightweight": "Guided Prayer Assistance",
+    "lightweightDesc": "Clear step-by-step voice guidance throughout the prayer.",
+    "nightFriendly": "Prayer History Tracking",
+    "nightFriendlyDesc": "Simple daily log to monitor completed prayers."
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "subtitle": "Three simple steps to guided prayer",
+    "step1": "Receive Adhan Notification",
+    "step1Desc": "The app automatically sends a notification at each prayer time to the elderly user's phone or their caregiver.",
+    "step2": "Choose Preferred Settings",
+    "step2Desc": "Select the preferred Imam voice and set the desired prayer duration before starting.",
+    "step3": "Start Guided Prayer",
+    "step3Desc": "With one tap, the prayer mat begins step-by-step voice guidance, helping the user perform each movement correctly."
+  },
+  "testimonials": {
+    "title": "What Users Say",
+    "subtitle": "Real trust from families who care about elderly comfort",
+    "t1Quote": "I noticed a big improvement in my father's comfort during prayer. The voice guidance is very clear.",
+    "t1Name": "Salman Alotaibi",
+    "t2Quote": "The app was extremely easy to set up and connect to the mat.",
+    "t2Name": "Noura Alharbi",
+    "t3Quote": "My mother now prays with more confidence and independence.",
+    "t3Name": "Khalid Alshammari",
+    "t4Quote": "The Imam voice selection feature is excellent for elderly users.",
+    "t4Name": "Reem Alqahtani",
+    "t5Quote": "The prayer notifications arrive accurately and on time.",
+    "t5Name": "Abdullah Almutairi",
+    "t6Quote": "The mat is comfortable, lightweight, and easy to move.",
+    "t6Name": "Mona Alzahrani",
+    "t7Quote": "I really like the prayer history tracking inside the app.",
+    "t7Name": "Faisal Alghamdi",
+    "t8Quote": "The customizable settings fit my father's needs perfectly.",
+    "t8Name": "Sara Aldosari",
+    "t9Quote": "The audio is clear even for someone with hearing difficulties.",
+    "t9Name": "Mohammed Alshahri",
+    "t10Quote": "A practical and meaningful product for the whole family.",
+    "t10Name": "Laila Alomari"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "q1": "Is the mat suitable for beginners?",
+    "a1": "Yes. The mat is designed for all levels, with clear step-by-step voice guidance.",
+    "q2": "How long does the battery last?",
+    "a2": "Up to several weeks with normal daily use. It recharges via USB.",
+    "q3": "Can I use it for all five daily prayers?",
+    "a3": "Yes. You can select Fajr, Dhuhr, Asr, Maghrib, or Isha.",
+    "q4": "Is it washable?",
+    "a4": "The surface is wipeable. The electronic unit is removable for safe cleaning.",
+    "q5": "What is the warranty?",
+    "a5": "One year warranty on the device. Contact us for support."
+  },
+  "ctaBanner": {
+    "title": "Ready to bring peace of mind to your home?",
+    "button": "Order Now"
+  },
+  "product": {
+    "title": "Smart Prayer Mat",
+    "description": "Electronic Imam for Elderly — voice-guided prayer with motion detection, simple controls, and a rechargeable battery. Designed for comfort and clarity.",
+    "price": "Price",
+    "specs": "Specifications",
+    "inTheBox": "What's in the Box",
+    "quantity": "Quantity",
+    "addToCart": "Add to Cart",
+    "addedToCart": "Added to cart"
+  },
+  "order": {
+    "title": "Place Your Order",
+    "subtitle": "Fill in your details and we'll get in touch",
+    "form": {
+      "fullName": "Full Name",
+      "phone": "Phone",
+      "address": "Address",
+      "city": "City",
+      "quantity": "Quantity",
+      "notes": "Notes (optional)"
+    },
+    "summary": "Order Summary",
+    "subtotal": "Subtotal",
+    "submit": "Submit Order",
+    "success": "Order submitted successfully! We will contact you soon."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We're here to help",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "message": "Message"
+    },
+    "submit": "Send Message",
+    "whatsapp": "Chat on WhatsApp",
+    "emailLabel": "Email us",
+    "success": "Message sent! We'll get back to you soon."
+  },
+  "footer": {
+    "links": "Links",
+    "copyright": "© {{year}} Smart Prayer Mat. All rights reserved."
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "message": "The page you're looking for doesn't exist.",
+    "backHome": "Back to Home"
+  },
+  "validation": {
+    "required": "This field is required",
+    "email": "Please enter a valid email",
+    "phone": "Please enter a valid phone number"
+  }
+}
